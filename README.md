@@ -66,10 +66,9 @@ npm start
 
 ### Accessing the Documentation
 
-Once the server is running (replace `5000` with your configured `PORT`):
-
-- **Interactive Swagger UI**: `http://localhost:<PORT>/api-docs`
-- **Raw OpenAPI JSON Specification**: `http://localhost:<PORT>/api-docs.json`
+- **Production Swagger UI**: `https://benbrook-e-com.onrender.com/api-docs`
+- **Production OpenAPI JSON Specification**: `https://benbrook-e-com.onrender.com/api-docs.json`
+- **Local Development**: `http://localhost:<PORT>/api-docs` and `http://localhost:<PORT>/api-docs.json` (select the `/` *Current Server* option in the Swagger UI Servers dropdown when testing locally)
 
 ### Authenticating in Swagger UI
 

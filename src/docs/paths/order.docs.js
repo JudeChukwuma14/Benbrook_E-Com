@@ -28,7 +28,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X POST http://localhost:5000/api/v1/order/checkout \
+ *       curl -X POST https://benbrook-e-com.onrender.com/api/v1/order/checkout \
  *         -H "Content-Type: application/json" \
  *         -H "x-session-id: guest-sess-9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d" \
  *         -d '{"email":"chidi.nwosu@example.com","shippingAddress":{"addressLine1":"14 Admiralty Way, Lekki Phase 1","city":"Lagos","state":"Lagos","country":"Nigeria"},"callback_url":"https://shop.example.com/checkout/verify"}'
@@ -223,7 +223,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X GET http://localhost:5000/api/v1/order/verify/ORDER-9f8e7d6c5b4a3210-1765091234567
+ *       curl -X GET https://benbrook-e-com.onrender.com/api/v1/order/verify/ORDER-9f8e7d6c5b4a3210-1765091234567
  *       ```
  *     parameters:
  *       - $ref: "#/components/parameters/PaymentReferencePath"
@@ -310,7 +310,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X GET http://localhost:5000/api/v1/order/admin/all \
+ *       curl -X GET https://benbrook-e-com.onrender.com/api/v1/order/admin/all \
  *         -H "Authorization: Bearer <ADMIN_ACCESS_TOKEN>"
  *       ```
  *     security:
@@ -361,7 +361,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X PATCH http://localhost:5000/api/v1/order/admin/6753f9c8b4c9d80012ab9999/status \
+ *       curl -X PATCH https://benbrook-e-com.onrender.com/api/v1/order/admin/6753f9c8b4c9d80012ab9999/status \
  *         -H "Authorization: Bearer <ADMIN_ACCESS_TOKEN>" \
  *         -H "Content-Type: application/json" \
  *         -d '{"status":"delivered"}'
@@ -443,7 +443,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X GET http://localhost:5000/api/v1/order/ \
+ *       curl -X GET https://benbrook-e-com.onrender.com/api/v1/order/ \
  *         -H "x-session-id: guest-sess-9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d"
  *       ```
  *     security:
@@ -486,7 +486,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X GET http://localhost:5000/api/v1/order/6753f9c8b4c9d80012ab9999 \
+ *       curl -X GET https://benbrook-e-com.onrender.com/api/v1/order/6753f9c8b4c9d80012ab9999 \
  *         -H "x-session-id: guest-sess-9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d"
  *       ```
  *     security:
@@ -546,7 +546,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X POST http://localhost:5000/api/v1/order/6753f9c8b4c9d80012ab9999/cancel \
+ *       curl -X POST https://benbrook-e-com.onrender.com/api/v1/order/6753f9c8b4c9d80012ab9999/cancel \
  *         -H "x-session-id: guest-sess-9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d"
  *       ```
  *     security:

@@ -1,6 +1,5 @@
 const path = require("path");
 const swaggerJSDoc = require("swagger-jsdoc");
-const ENV = require("./env");
 const {
   securitySchemes,
   parameters,
@@ -10,17 +9,17 @@ const {
 
 const servers = [
   {
-    url: `http://localhost:${ENV.PORT || 5000}`,
-    description: "Local Development Server",
+    url:
+      process.env.PRODUCTION_URL ||
+      process.env.RENDER_EXTERNAL_URL ||
+      "https://benbrook-e-com.onrender.com",
+    description: "Production Server",
+  },
+  {
+    url: "/",
+    description: "Current Server (auto-detected from browser origin)",
   },
 ];
-
-if (process.env.PRODUCTION_URL) {
-  servers.push({
-    url: process.env.PRODUCTION_URL,
-    description: "Configured Production Server",
-  });
-}
 
 const swaggerDefinition = {
   openapi: "3.0.3",

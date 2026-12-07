@@ -32,7 +32,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X POST http://localhost:5000/api/v1/auth/create_user \
+ *       curl -X POST https://benbrook-e-com.onrender.com/api/v1/auth/create_user \
  *         -H "Content-Type: application/json" \
  *         -d '{"userName":"Amina Okafor","email":"amina.okafor@example.com","password":"StrongPass!2026"}'
  *       ```
@@ -123,7 +123,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X POST http://localhost:5000/api/v1/auth/verify_otp \
+ *       curl -X POST https://benbrook-e-com.onrender.com/api/v1/auth/verify_otp \
  *         -H "Content-Type: application/json" \
  *         -d '{"email":"amina.okafor@example.com","otp":"A7K9M2"}'
  *       ```
@@ -203,7 +203,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X POST http://localhost:5000/api/v1/auth/resend_otp \
+ *       curl -X POST https://benbrook-e-com.onrender.com/api/v1/auth/resend_otp \
  *         -H "Content-Type: application/json" \
  *         -d '{"email":"amina.okafor@example.com"}'
  *       ```
@@ -275,7 +275,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -i -c cookies.txt -X POST http://localhost:5000/api/v1/auth/login \
+ *       curl -i -c cookies.txt -X POST https://benbrook-e-com.onrender.com/api/v1/auth/login \
  *         -H "Content-Type: application/json" \
  *         -d '{"email":"amina.okafor@example.com","password":"StrongPass!2026"}'
  *       ```
@@ -357,7 +357,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -b cookies.txt -c cookies.txt -X POST http://localhost:5000/api/v1/auth/logout
+ *       curl -b cookies.txt -c cookies.txt -X POST https://benbrook-e-com.onrender.com/api/v1/auth/logout
  *       ```
  *     responses:
  *       "200":
@@ -396,7 +396,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -b cookies.txt -X POST http://localhost:5000/api/v1/auth/refresh_token
+ *       curl -b cookies.txt -X POST https://benbrook-e-com.onrender.com/api/v1/auth/refresh_token
  *       ```
  *     security:
  *       - refreshTokenCookie: []
@@ -453,7 +453,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X POST http://localhost:5000/api/v1/auth/forget_password \
+ *       curl -X POST https://benbrook-e-com.onrender.com/api/v1/auth/forget_password \
  *         -H "Content-Type: application/json" \
  *         -d '{"email":"amina.okafor@example.com"}'
  *       ```
@@ -521,7 +521,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X POST http://localhost:5000/api/v1/auth/reset_password \
+ *       curl -X POST https://benbrook-e-com.onrender.com/api/v1/auth/reset_password \
  *         -H "Content-Type: application/json" \
  *         -d '{"email":"amina.okafor@example.com","otp":"Z4P8Q1","password":"NewSecurePass!99"}'
  *       ```

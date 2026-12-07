@@ -21,7 +21,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X GET http://localhost:5000/api/v1/cart/all_cart \
+ *       curl -X GET https://benbrook-e-com.onrender.com/api/v1/cart/all_cart \
  *         -H "x-session-id: guest-sess-9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d"
  *       ```
  *     security:
@@ -113,7 +113,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X POST http://localhost:5000/api/v1/cart/add \
+ *       curl -X POST https://benbrook-e-com.onrender.com/api/v1/cart/add \
  *         -H "Content-Type: application/json" \
  *         -H "x-session-id: guest-sess-9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d" \
  *         -d '{"productId":"6753f1a2b4c9d80012ab3456","quantity":2}'
@@ -221,7 +221,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X PATCH http://localhost:5000/api/v1/cart/increase/6753f1a2b4c9d80012ab3456 \
+ *       curl -X PATCH https://benbrook-e-com.onrender.com/api/v1/cart/increase/6753f1a2b4c9d80012ab3456 \
  *         -H "x-session-id: guest-sess-9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d"
  *       ```
  *     security:
@@ -303,7 +303,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X PATCH http://localhost:5000/api/v1/cart/decrease/6753f1a2b4c9d80012ab3456 \
+ *       curl -X PATCH https://benbrook-e-com.onrender.com/api/v1/cart/decrease/6753f1a2b4c9d80012ab3456 \
  *         -H "x-session-id: guest-sess-9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d"
  *       ```
  *     security:
@@ -384,7 +384,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X DELETE http://localhost:5000/api/v1/cart/remove/6753f1a2b4c9d80012ab3456 \
+ *       curl -X DELETE https://benbrook-e-com.onrender.com/api/v1/cart/remove/6753f1a2b4c9d80012ab3456 \
  *         -H "x-session-id: guest-sess-9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d"
  *       ```
  *     security:
@@ -444,7 +444,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X DELETE http://localhost:5000/api/v1/cart/clear \
+ *       curl -X DELETE https://benbrook-e-com.onrender.com/api/v1/cart/clear \
  *         -H "x-session-id: guest-sess-9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d"
  *       ```
  *     security:

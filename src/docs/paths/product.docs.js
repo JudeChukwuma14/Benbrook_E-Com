@@ -22,7 +22,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X GET http://localhost:5000/api/v1/product/get_all_products
+ *       curl -X GET https://benbrook-e-com.onrender.com/api/v1/product/get_all_products
  *       ```
  *     responses:
  *       "200":
@@ -86,7 +86,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X GET http://localhost:5000/api/v1/product/6753f1a2b4c9d80012ab3456
+ *       curl -X GET https://benbrook-e-com.onrender.com/api/v1/product/6753f1a2b4c9d80012ab3456
  *       ```
  *     parameters:
  *       - $ref: "#/components/parameters/ProductIdPath"
@@ -167,7 +167,7 @@
  *
  *       ### cURL Example (Multipart Upload)
  *       ```bash
- *       curl -X POST http://localhost:5000/api/v1/product/create_products \
+ *       curl -X POST https://benbrook-e-com.onrender.com/api/v1/product/create_products \
  *         -H "Authorization: Bearer <ADMIN_ACCESS_TOKEN>" \
  *         -F "productName=Noise-Cancelling Wireless Headphones" \
  *         -F "price=85000" \
@@ -271,7 +271,7 @@
  *
  *       ### cURL Example (Partial Metadata Update Without New Images)
  *       ```bash
- *       curl -X PUT http://localhost:5000/api/v1/product/update_products/6753f1a2b4c9d80012ab3456 \
+ *       curl -X PUT https://benbrook-e-com.onrender.com/api/v1/product/update_products/6753f1a2b4c9d80012ab3456 \
  *         -H "Authorization: Bearer <ADMIN_ACCESS_TOKEN>" \
  *         -F "price=92000" \
  *         -F "quantity=40"
@@ -376,7 +376,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X DELETE http://localhost:5000/api/v1/product/delete_products/6753f1a2b4c9d80012ab3456 \
+ *       curl -X DELETE https://benbrook-e-com.onrender.com/api/v1/product/delete_products/6753f1a2b4c9d80012ab3456 \
  *         -H "Authorization: Bearer <ADMIN_ACCESS_TOKEN>"
  *       ```
  *     security:

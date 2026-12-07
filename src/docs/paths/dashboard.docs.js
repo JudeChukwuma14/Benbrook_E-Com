@@ -29,7 +29,7 @@
  *
  *       ### cURL Example
  *       ```bash
- *       curl -X GET http://localhost:5000/api/v1/dashboard/admin/stats \
+ *       curl -X GET https://benbrook-e-com.onrender.com/api/v1/dashboard/admin/stats \
  *         -H "Authorization: Bearer <ADMIN_ACCESS_TOKEN>"
  *       ```
  *     security:
